@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "io.github.udlepsprog2"
-version = "2026.3-SNAPSHOT"
+version = "2027.1-SNAPSHOT"
 
 repositories {
     mavenCentral()
@@ -29,7 +29,7 @@ tasks.javadoc {
 
 java {
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(21))
+        languageVersion.set(JavaLanguageVersion.of(25))
     }
     withSourcesJar()
 }
